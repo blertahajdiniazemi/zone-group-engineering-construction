@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#241E1A"/><stop offset="100%" stop-color="#14110F"/>
+    </linearGradient>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#D4C2AF" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <rect width="480" height="360" fill="url(#g)"/>
+  <g stroke="#D4C2AF" stroke-opacity="0.12">
+    <path d="M0 60h480M0 300h480M60 0v360M420 0v360"/>
+  </g>
+
+  <g stroke="#C78157" stroke-width="2.2">
+    <path d="M96 276V150M384 276V150M96 150l144-46 144 46"/>
+  </g>
+  <g stroke="#C78157" stroke-opacity="0.4">
+    <path d="M240 104v46M168 127v23M312 127v23"/>
+    <path d="M96 150l72-23M168 127l72 23M240 150l72-23M312 127l72 23"/>
+  </g>
+  <path d="M72 276h336" stroke="#D4C2AF" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g stroke="#D4C2AF" stroke-opacity="0.3">
+    <path d="M96 200h288"/>
+    <path d="M144 276V200M192 276V200M288 276V200M336 276V200" stroke-opacity="0.16"/>
+  </g>
+  <g stroke="#C78157" stroke-opacity="0.8" stroke-width="1.4">
+    <path d="M120 178h216"/>
+    <path d="M160 178v16h24v-16M280 178v16h24v-16"/>
+  </g>
+  <g stroke="#D4C2AF" stroke-opacity="0.35">
+    <rect x="204" y="232" width="72" height="44"/>
+    <path d="M204 254h72M240 232v44"/>
+  </g>
+  <g stroke="#D4C2AF" stroke-opacity="0.3">
+    <path d="M96 300h288M96 294v12M384 294v12"/>
+  </g>
+
+  <g stroke="#C78157" stroke-opacity="0.8">
+    <path d="M24 24h20M24 24v20M456 24h-20M456 24v20M24 336h20M24 336v-20M456 336h-20M456 336v-20"/>
+  </g>
+  <text x="240" y="338" font-family="monospace" font-size="9" fill="#C78157" fill-opacity="0.7"
+        text-anchor="middle" letter-spacing="3">SHEMBULL — ZËVENDËSO</text>
+  <text x="240" y="46" font-family="monospace" font-size="9" fill="#D4C2AF" fill-opacity="0.45"
+        text-anchor="middle" letter-spacing="2">SEKSION — INDUSTRI</text>
+</svg>

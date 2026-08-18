@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#211C18"/><stop offset="100%" stop-color="#14110F"/>
+    </linearGradient>
+    <linearGradient id="cop4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C78157"/><stop offset="100%" stop-color="#D4C2AF"/>
+    </linearGradient>
+    <pattern id="grid4" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#D4C2AF" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="640" height="512" fill="url(#bg4)"/>
+  <rect width="640" height="512" fill="url(#grid4)"/>
+
+  <!-- Ground -->
+  <path d="M20 448H620" stroke="#D4C2AF" stroke-opacity="0.4" stroke-width="1.5"/>
+  <g stroke="#D4C2AF" stroke-opacity="0.16">
+    <path d="M30 456l-8 10M70 456l-8 10M110 456l-8 10M150 456l-8 10M190 456l-8 10M230 456l-8 10M270 456l-8 10M310 456l-8 10M350 456l-8 10M390 456l-8 10M430 456l-8 10M470 456l-8 10M510 456l-8 10M550 456l-8 10M590 456l-8 10"/>
+  </g>
+
+  <!-- ===== PORTAL FRAME (copper, primary structure) ===== -->
+  <g stroke="url(#cop4)" stroke-width="3">
+    <path d="M96 448V150"/>
+    <path d="M420 448V150"/>
+    <path d="M96 150h324"/>
+  </g>
+  <!-- Web lines to read as I-sections -->
+  <g stroke="#C78157" stroke-opacity="0.35" stroke-width="1.2">
+    <path d="M88 448V150M104 448V150M412 448V150M428 448V150"/>
+    <path d="M96 142h324M96 158h324"/>
+  </g>
+
+  <!-- Baseplates -->
+  <g stroke="#C78157" stroke-width="2">
+    <path d="M74 448h44M398 448h44"/>
+  </g>
+  <g fill="#C78157">
+    <circle cx="82" cy="442" r="2.6"/><circle cx="110" cy="442" r="2.6"/>
+    <circle cx="406" cy="442" r="2.6"/><circle cx="434" cy="442" r="2.6"/>
+  </g>
+
+  <!-- Haunches at the knee joints -->
+  <g stroke="#C78157" stroke-width="1.6" stroke-opacity="0.8">
+    <path d="M104 186L150 150M412 186L366 150"/>
+  </g>
+
+  <!-- ===== ROOF TRUSS ===== -->
+  <g stroke="#D4C2AF" stroke-opacity="0.5" stroke-width="1.6">
+    <path d="M96 150L258 78L420 150"/>
+  </g>
+  <g stroke="#D4C2AF" stroke-opacity="0.32" stroke-width="1.1">
+    <path d="M258 78v72"/>
+    <path d="M137 132v18M177 114v36M218 96v54M298 96v54M339 114v36M379 132v18"/>
+    <path d="M96 150l41-18M137 132l40 18M177 150l41-36M218 114l40 36M258 150l40-54M298 96l41 54M339 150l40-18M379 132l41 18"/>
+  </g>
+  <!-- Purlins -->
+  <g stroke="#D4C2AF" stroke-opacity="0.22">
+    <path d="M133 130h8M173 112h8M214 94h8M295 94h8M335 112h8M376 130h8"/>
+  </g>
+
+  <!-- ===== BRACED BAY ===== -->
+  <g stroke="#D4C2AF" stroke-opacity="0.3" stroke-width="1.3">
+    <path d="M96 300h324"/>
+    <path d="M96 300L420 150M420 300L96 150" stroke-opacity="0.14"/>
+  </g>
+
+  <!-- ===== TECHNICAL PLATFORM ===== -->
+  <g stroke="#C78157" stroke-width="2">
+    <path d="M448 320h150"/>
+  </g>
+  <rect x="448" y="320" width="150" height="7" fill="#C78157" fill-opacity="0.18"/>
+  <!-- grating -->
+  <g stroke="#C78157" stroke-opacity="0.3">
+    <path d="M462 320v7M478 320v7M494 320v7M510 320v7M526 320v7M542 320v7M558 320v7M574 320v7M590 320v7"/>
+  </g>
+  <!-- platform legs -->
+  <g stroke="#C78157" stroke-width="1.8">
+    <path d="M462 327v121M584 327v121"/>
+  </g>
+  <g stroke="#C78157" stroke-opacity="0.35">
+    <path d="M462 380h122M462 327l122 53M584 327l-122 53" stroke-opacity="0.18"/>
+  </g>
+  <!-- handrail -->
+  <g stroke="#D4C2AF" stroke-opacity="0.55" stroke-width="1.4">
+    <path d="M448 250h150"/>
+    <path d="M448 285h150" stroke-opacity="0.3"/>
+    <path d="M448 250v70M486 250v70M524 250v70M562 250v70M598 250v70"/>
+  </g>
+
+  <!-- ===== STAIR ===== -->
+  <g stroke="#D4C2AF" stroke-opacity="0.5" stroke-width="1.5">
+    <path d="M448 320L358 448"/>
+    <path d="M470 336L380 462" stroke-opacity="0.28"/>
+  </g>
+  <g stroke="#C78157" stroke-opacity="0.75" stroke-width="1.4">
+    <path d="M441 330h18M430 346h18M419 362h18M408 378h18M397 394h18M386 410h18M375 426h18M364 442h18"/>
+  </g>
+  <!-- stair handrail -->
+  <g stroke="#D4C2AF" stroke-opacity="0.35">
+    <path d="M448 282L358 410"/>
+    <path d="M448 320v-38M418 362v-38M388 404v-38M358 448v-38"/>
+  </g>
+
+  <!-- Bolted connection detail, called out -->
+  <g>
+    <circle cx="420" cy="150" r="24" stroke="#D4C2AF" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+    <path d="M444 150h44" stroke="#D4C2AF" stroke-opacity="0.3"/>
+    <text x="494" y="146" font-family="monospace" font-size="9" fill="#D4C2AF" fill-opacity="0.55" letter-spacing="1.2">NYJE</text>
+    <text x="494" y="158" font-family="monospace" font-size="9" fill="#D4C2AF" fill-opacity="0.55" letter-spacing="1.2">E BULONUAR</text>
+  </g>
+  <g fill="#C78157" fill-opacity="0.9">
+    <circle cx="410" cy="142" r="2.2"/><circle cx="410" cy="158" r="2.2"/>
+    <circle cx="424" cy="142" r="2.2"/><circle cx="424" cy="158" r="2.2"/>
+  </g>
+
+  <!-- Dimensions -->
+  <g stroke="#D4C2AF" stroke-opacity="0.35">
+    <path d="M96 484h324M96 478v12M420 478v12"/>
+    <path d="M44 150v298M38 150h12M38 448h12"/>
+  </g>
+  <text x="258" y="500" font-family="monospace" font-size="9.5" fill="#D4C2AF" fill-opacity="0.5" text-anchor="middle" letter-spacing="1.4">HAPËSIRA E LIRË</text>
+  <text x="24" y="300" font-family="monospace" font-size="9.5" fill="#D4C2AF" fill-opacity="0.5" text-anchor="middle" letter-spacing="1.4" transform="rotate(-90 24 300)">LARTËSIA</text>
+
+  <g font-family="monospace" font-size="9.5" letter-spacing="1.4">
+    <path d="M40 42h18" stroke="#C78157" stroke-width="2"/>
+    <text x="66" y="46" fill="#C78157">KONSTRUKSION MBAJTËS</text>
+  </g>
+</svg>

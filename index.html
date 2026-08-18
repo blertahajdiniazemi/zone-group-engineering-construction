@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zone Engineering &amp; Construction — Inxhinieri, instalime teknike dhe ndërtim</title>
+<meta name="description" content="Zone Group Engineering &amp; Construction — inxhinieri, instalime teknike, HVAC, punime ndërtimore, montime, konstrukcione metalike dhe përfundim profesional të objekteve në Kosovë.">
+<meta name="theme-color" content="#14110F">
+<link rel="canonical" href="https://engineering-construction.zonegroup-ks.com/">
+<meta property="og:url" content="https://engineering-construction.zonegroup-ks.com/">
+<meta property="og:site_name" content="Zone Engineering &amp; Construction">
+<meta property="og:title" content="Zone Engineering &amp; Construction">
+<meta property="og:description" content="Inxhinieri, instalime teknike, HVAC, punime ndërtimore, montime, konstrukcione metalike dhe përfundim profesional të objekteve.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sq_AL">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+
+<!-- ============================================================
+     Ambient field. A fixed blueprint grid with two very soft
+     copper masses behind it. Far more restrained than the Real
+     Estate build: this brand reads as still and measured, so the
+     ambience is close to motionless.
+     ============================================================ -->
+<div class="field" aria-hidden="true">
+  <span class="field__grid"></span>
+  <span class="field__mass field__mass--a"></span>
+  <span class="field__mass field__mass--b"></span>
+  <span class="field__grain"></span>
+</div>
+
+<!-- Drafting guides: thin crosshair lines tracking the cursor.
+     Desktop only, hero only, very low opacity. -->
+<div class="guides" id="guides" aria-hidden="true">
+  <span class="guides__v" id="guidesV"></span>
+  <span class="guides__h" id="guidesH"></span>
+</div>
+
+<a class="skip" href="#main">Kalo te përmbajtja</a>
+
+<!-- ============================================================
+     Signature: the elevation rule. A measuring scale down the
+     right edge. The index marker tracks scroll and snaps to the
+     nearest section — precise, not springy.
+     ============================================================ -->
+<div class="rule" aria-hidden="true">
+  <div class="rule__track">
+    <span class="rule__ticks" id="ruleTicks"></span>
+    <span class="rule__progress" id="ruleProgress"></span>
+    <span class="rule__index" id="ruleIndex"></span>
+  </div>
+  <span class="rule__readout" id="ruleReadout">00</span>
+</div>
+
+<header class="topbar" id="topbar">
+  <div class="topbar__inner">
+    <a class="wordmark" href="#top" aria-label="Zone Engineering and Construction">
+      <span class="wordmark__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect class="wordmark__box" x="3.5" y="3.5" width="17" height="17"/><path class="wordmark__cross" d="M12 1.5v21M1.5 12h21"/></svg>
+      </span>
+      <span class="wordmark__text">
+        <span class="wordmark__name">ZONE</span>
+        <span class="wordmark__sub">ENGINEERING &amp; CONSTRUCTION</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigimi kryesor"></nav>
+
+    <div class="topbar__actions">
+      <a class="btn btn--primary btn--sm topbar__cta" href="#oferta">Kërko ofertë</a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mobilenav" aria-label="Menyja">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <span class="topbar__line" aria-hidden="true"></span>
+</header>
+
+<div class="mobilenav" id="mobilenav" hidden>
+  <nav class="mobilenav__inner" id="mobilenavLinks" aria-label="Navigimi mobil"></nav>
+</div>
+
+<main id="main">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top">
+  <div class="hero__inner">
+    <div class="hero__col">
+      <p class="hero__eyebrow reveal" data-delay="0" id="heroEyebrow"></p>
+      <h1 class="hero__title reveal" data-delay="1">
+        <span class="hero__line" id="heroLine1"></span>
+        <span class="hero__line hero__line--accent" id="heroLine2"></span>
+      </h1>
+      <p class="hero__tagline reveal" data-delay="2" id="heroTagline"></p>
+      <div class="hero__actions reveal" data-delay="3">
+        <a class="btn btn--primary" id="heroCta1" href="#oferta"></a>
+        <a class="btn btn--ghost" id="heroCta2" href="#sherbimet"></a>
+      </div>
+      <dl class="hero__facts reveal" data-delay="4" id="heroFacts"></dl>
+    </div>
+
+    <!-- Structural plate: an architectural drawing that draws
+         itself in on load, framed by extension lines. -->
+    <div class="plate reveal" data-delay="2">
+      <div class="plate__frame">
+        <img class="plate__image" src="images/blueprint-hero.svg" alt="Vizatim teknik i një objekti me shtresat strukturore dhe instalimet" loading="eager">
+        <span class="plate__scan" aria-hidden="true"></span>
+      </div>
+      <span class="plate__dim plate__dim--top" aria-hidden="true"><i></i><b>SEKSION A–A</b><i></i></span>
+      <span class="plate__corner plate__corner--tl" aria-hidden="true"></span>
+      <span class="plate__corner plate__corner--tr" aria-hidden="true"></span>
+      <span class="plate__corner plate__corner--bl" aria-hidden="true"></span>
+      <span class="plate__corner plate__corner--br" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+
+<span class="sectionline" aria-hidden="true"></span>
+
+<!-- ===================== SHËRBIMET ===================== -->
+<section class="section" id="sherbimet">
+  <div class="shell">
+    <header class="sechead">
+      <p class="sechead__eyebrow reveal">Shërbimet tona</p>
+      <h2 class="sechead__title reveal" data-delay="1">Tetë disiplina, të lidhura mes vete.</h2>
+      <p class="sechead__text reveal" data-delay="2">Secila fushë funksionon më mirë kur planifikohet së bashku me të tjerat. Klikoni një shërbim për fushëveprimin e plotë.</p>
+    </header>
+    <div class="grid grid--services" id="servicesGrid"></div>
+  </div>
+</section>
+
+<span class="sectionline" aria-hidden="true"></span>
+
+<!-- ===================== VIJA KOHORE ===================== -->
+<section class="section section--tight" id="procesi">
+  <div class="shell">
+    <header class="sechead">
+      <p class="sechead__eyebrow reveal" id="tlEyebrow"></p>
+      <h2 class="sechead__title reveal" data-delay="1" id="tlTitle"></h2>
+      <p class="sechead__text reveal" data-delay="2" id="tlText"></p>
+    </header>
+    <ol class="timeline" id="timeline"></ol>
+  </div>
+</section>
+
+<span class="sectionline" aria-hidden="true"></span>
+
+<!-- ===================== SISTEMET ===================== -->
+<section class="section" id="sistemet">
+  <div class="shell">
+    <header class="sechead">
+      <p class="sechead__eyebrow reveal" id="sysEyebrow"></p>
+      <h2 class="sechead__title reveal" data-delay="1" id="sysTitle"></h2>
+      <p class="sechead__text reveal" data-delay="2" id="sysText"></p>
+    </header>
+    <div class="systems" id="systems"></div>
+  </div>
+</section>
+
+<span class="sectionline" aria-hidden="true"></span>
+
+<!-- ===================== SEKSIONET ME FOKUS ===================== -->
+<div id="features"></div>
+
+<span class="sectionline" aria-hidden="true"></span>
+
+<!-- ===================== PROJEKTET ===================== -->
+<section class="section" id="projektet">
+  <div class="shell">
+    <header class="sechead">
+      <p class="sechead__eyebrow reveal">Projektet</p>
+      <h2 class="sechead__title reveal" data-delay="1">Struktura e një projekti të dokumentuar.</h2>
+      <p class="sechead__note reveal" data-delay="2" id="projectsNote"></p>
+    </header>
+    <div class="filterbar reveal" data-delay="2">
+      <div class="filterbar__buttons" id="projectFilters" role="group" aria-label="Filtro projektet"></div>
+      <span class="filterbar__count" id="projectCount"></span>
+    </div>
+    <div class="grid grid--projects" id="projectsGrid"></div>
+  </div>
+</section>
+
+<span class="sectionline" aria-hidden="true"></span>
+
+<!-- ===================== PSE NE ===================== -->
+<section class="section" id="pse">
+  <div class="shell">
+    <header class="sechead">
+      <p class="sechead__eyebrow reveal" id="whyEyebrow"></p>
+      <h2 class="sechead__title reveal" data-delay="1" id="whyTitle"></h2>
+      <p class="sechead__text reveal" data-delay="2" id="whyText"></p>
+    </header>
+    <div class="grid grid--why" id="whyGrid"></div>
+  </div>
+</section>
+
+<span class="sectionline" aria-hidden="true"></span>
+
+<!-- ===================== SEKTORËT ===================== -->
+<section class="section section--tight" id="sektoret">
+  <div class="shell">
+    <header class="sechead">
+      <p class="sechead__eyebrow reveal" id="secEyebrow"></p>
+      <h2 class="sechead__title reveal" data-delay="1" id="secTitle"></h2>
+    </header>
+    <ul class="sectors" id="sectors"></ul>
+  </div>
+</section>
+
+<span class="sectionline" aria-hidden="true"></span>
+
+<!-- ===================== PROCESI ===================== -->
+<section class="section" id="hapat">
+  <div class="shell">
+    <header class="sechead">
+      <p class="sechead__eyebrow reveal" id="prEyebrow"></p>
+      <h2 class="sechead__title reveal" data-delay="1" id="prTitle"></h2>
+    </header>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<span class="sectionline" aria-hidden="true"></span>
+
+<!-- ===================== KËRKO OFERTË ===================== -->
+<section class="section" id="oferta">
+  <div class="shell">
+    <div class="quote">
+      <div class="quote__intro">
+        <p class="sechead__eyebrow reveal" id="qEyebrow"></p>
+        <h2 class="sechead__title reveal" data-delay="1" id="qTitle"></h2>
+        <p class="sechead__text reveal" data-delay="2" id="qText"></p>
+        <div class="quote__direct reveal" data-delay="3">
+          <a class="quote__phone" href="tel:CALL_PHONE_DIGITS" id="quotePhone">—</a>
+          <a class="quote__email" href="mailto:EMAIL_ADDRESS" id="quoteEmail">—</a>
+        </div>
+      </div>
+      <form class="form reveal" data-delay="2" id="quoteForm" novalidate></form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <span class="sectionline" aria-hidden="true"></span>
+  <div class="shell footer__inner">
+    <div class="footer__brand">
+      <span class="wordmark wordmark--small">
+        <span class="wordmark__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect class="wordmark__box" x="3.5" y="3.5" width="17" height="17"/><path class="wordmark__cross" d="M12 1.5v21M1.5 12h21"/></svg>
+        </span>
+        <span class="wordmark__text">
+          <span class="wordmark__name">ZONE</span>
+          <span class="wordmark__sub">ENGINEERING &amp; CONSTRUCTION</span>
+        </span>
+      </span>
+      <p class="footer__note" id="footerNote"></p>
+    </div>
+    <div class="footer__contact">
+      <span class="footer__label">Kontakt</span>
+      <a class="footer__phone" href="tel:CALL_PHONE_DIGITS" id="footerPhone">—</a>
+      <a class="footer__email" href="mailto:EMAIL_ADDRESS" id="footerEmail">—</a>
+      <span class="footer__city" id="footerCity"></span>
+    </div>
+    <div class="footer__family">
+      <span class="footer__label" id="footerFamily"></span>
+      <span class="footer__familynote" id="footerFamilyNote"></span>
+    </div>
+  </div>
+  <div class="shell footer__legal">
+    <span id="footerLegal"></span>
+    <span id="footerUpdated"></span>
+  </div>
+</footer>
+
+<!-- Paneli i detajeve për shërbimet dhe projektet -->
+<div class="detail" id="detail" hidden>
+  <div class="detail__backdrop" data-close></div>
+  <div class="detail__panel" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <button class="detail__close" type="button" data-close aria-label="Mbyll">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="detail__scroll" id="detailBody"></div>
+  </div>
+</div>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+<script src="drafting.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#241E1A"/><stop offset="100%" stop-color="#14110F"/>
+    </linearGradient>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#D4C2AF" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <rect width="480" height="360" fill="url(#g)"/>
+  <g stroke="#D4C2AF" stroke-opacity="0.12">
+    <path d="M0 60h480M0 300h480M60 0v360M420 0v360"/>
+  </g>
+
+  <g stroke="#D4C2AF" stroke-opacity="0.5" stroke-width="1.5">
+    <rect x="84" y="92" width="312" height="176"/>
+  </g>
+  <g stroke="#D4C2AF" stroke-opacity="0.2">
+    <path d="M84 128h312M84 164h312M84 200h312M84 236h312"/>
+    <path d="M136 92v176M188 92v176M240 92v176M292 92v176M344 92v176"/>
+  </g>
+  <g stroke="#C78157" stroke-width="1.4">
+    <path d="M100 110h24M152 110h24M204 110h24M256 110h24M308 110h24M360 110h24"/>
+    <path d="M100 182h24M152 182h24M204 182h24M256 182h24M308 182h24M360 182h24"/>
+    <path d="M100 254h24M152 254h24M204 254h24M256 254h24M308 254h24M360 254h24"/>
+  </g>
+  <g stroke="#C78157" stroke-opacity="0.5">
+    <rect x="146" y="140" width="32" height="14"/><rect x="302" y="140" width="32" height="14"/>
+    <rect x="146" y="212" width="32" height="14"/><rect x="302" y="212" width="32" height="14"/>
+  </g>
+  <g stroke="#D4C2AF" stroke-opacity="0.35">
+    <circle cx="240" cy="146" r="6"/><circle cx="240" cy="218" r="6"/>
+  </g>
+
+  <g stroke="#C78157" stroke-opacity="0.8">
+    <path d="M24 24h20M24 24v20M456 24h-20M456 24v20M24 336h20M24 336v-20M456 336h-20M456 336v-20"/>
+  </g>
+  <text x="240" y="338" font-family="monospace" font-size="9" fill="#C78157" fill-opacity="0.7"
+        text-anchor="middle" letter-spacing="3">SHEMBULL — ZËVENDËSO</text>
+  <text x="240" y="46" font-family="monospace" font-size="9" fill="#D4C2AF" fill-opacity="0.45"
+        text-anchor="middle" letter-spacing="2">PLAN TAVANI — FIT-OUT</text>
+</svg>

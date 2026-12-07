@@ -9,6 +9,9 @@
    ===================================================================== */
 (function () {
   "use strict";
+  /* ZONE GROUP i18n: Albanian text -> visitor's language (zg/zg-i18n.js) */
+  var zgT = (window.ZGI18N && window.ZGI18N.t) || function (s) { return s; };
+
 
   var C = window.ZONE_ENG || {};
   var T = C.TEXT || {};
@@ -133,7 +136,7 @@
     setText("footerFamilyNote", C.FOOTER.familyNote);
     setText("footerLegal",
       "© " + new Date().getFullYear() + " Zone Group Engineering & Construction. " + C.FOOTER.legal);
-    setText("footerUpdated", "Përditësuar: " + C.LAST_UPDATED);
+    setText("footerUpdated", zgT("Përditësuar: ") + C.LAST_UPDATED);
   }
 
   function buildNav() {
@@ -674,15 +677,15 @@
 
     // Compose the email body in Albanian
     var body =
-      "Emri: " + name + "\n" +
-      "Telefoni: " + phone + "\n" +
-      (email ? "Email: " + email + "\n" : "") +
-      (type ? "Lloji i objektit: " + type + "\n" : "") +
-      "Shërbimet: " + services.join(", ") + "\n\n" +
-      "Përshkrimi:\n" + message + "\n";
+      zgT("Emri: ") + name + "\n" +
+      zgT("Telefoni: ") + phone + "\n" +
+      (email ? zgT("Email: ") + email + "\n" : "") +
+      (type ? zgT("Lloji i objektit: ") + type + "\n" : "") +
+      zgT("Shërbimet: ") + services.join(", ") + "\n\n" +
+      zgT("Përshkrimi:\n") + message + "\n";
 
     var href = "mailto:" + C.EMAIL +
-      "?subject=" + encodeURIComponent("Kërkesë për ofertë — " + name) +
+      "?subject=" + encodeURIComponent(zgT("Kërkesë për ofertë — ") + name) +
       "&body=" + encodeURIComponent(body);
 
     var success = el("qSuccess");

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14110F"/><stop offset="55%" stop-color="#211C18"/><stop offset="100%" stop-color="#2A231E"/>
+    </linearGradient>
+    <linearGradient id="cop3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C78157"/><stop offset="100%" stop-color="#D4C2AF"/>
+    </linearGradient>
+    <pattern id="grid3" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#D4C2AF" stroke-opacity="0.06"/>
+    </pattern>
+    <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C78157" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#C78157" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="512" fill="url(#bg3)"/>
+  <rect width="640" height="512" fill="url(#grid3)"/>
+
+  <!-- Progressive completion: bare at left, finished at right.
+       The four zones read as one continuous space. -->
+
+  <!-- Floor -->
+  <path d="M0 430H640" stroke="#D4C2AF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Ceiling line -->
+  <path d="M0 96H640" stroke="#D4C2AF" stroke-opacity="0.28" stroke-width="1.4"/>
+
+  <!-- Zone separators -->
+  <g stroke="#D4C2AF" stroke-opacity="0.14" stroke-dasharray="5 6">
+    <path d="M160 60V462M320 60V462M480 60V462"/>
+  </g>
+
+  <!-- ===== ZONE 1: STRUCTURE ===== -->
+  <g stroke="#D4C2AF" stroke-opacity="0.42" stroke-width="1.5">
+    <path d="M40 430V96M132 430V96"/>
+    <path d="M40 96h92"/>
+  </g>
+  <g stroke="#D4C2AF" stroke-opacity="0.2">
+    <path d="M40 430L132 96M132 430L40 96"/>
+  </g>
+  <text x="86" y="466" font-family="monospace" font-size="9" fill="#D4C2AF" fill-opacity="0.5" text-anchor="middle" letter-spacing="1.2">STRUCTURE</text>
+
+  <!-- ===== ZONE 2: SERVICES ===== -->
+  <g stroke="#D4C2AF" stroke-opacity="0.32" stroke-width="1.4">
+    <path d="M188 430V96M292 430V96"/>
+  </g>
+  <!-- ducts and conduits in copper -->
+  <g stroke="#C78157" stroke-width="1.7">
+    <path d="M188 130h104"/>
+    <path d="M188 150h72v26"/>
+  </g>
+  <g stroke="#C78157" stroke-opacity="0.5">
+    <path d="M212 122v16M240 122v16M268 122v16"/>
+    <path d="M260 176h32"/>
+  </g>
+  <!-- conduit drops -->
+  <g stroke="#C78157" stroke-opacity="0.7" stroke-dasharray="6 5">
+    <path d="M208 150v148M282 150v148"/>
+  </g>
+  <g fill="#C78157"><rect x="202" y="298" width="12" height="18"/><rect x="276" y="298" width="12" height="18"/></g>
+  <text x="240" y="466" font-family="monospace" font-size="9" fill="#C78157" fill-opacity="0.75" text-anchor="middle" letter-spacing="1.2">INSTALLATIONS</text>
+
+  <!-- ===== ZONE 3: WALLS + CEILING ===== -->
+  <g stroke="#D4C2AF" stroke-opacity="0.4" stroke-width="1.4">
+    <path d="M348 430V96M452 430V96"/>
+    <!-- suspended ceiling grid -->
+    <path d="M348 150h104"/>
+  </g>
+  <g stroke="#D4C2AF" stroke-opacity="0.25">
+    <path d="M348 128h104M374 128v22M400 128v22M426 128v22"/>
+  </g>
+  <!-- stud partition -->
+  <g stroke="#D4C2AF" stroke-opacity="0.3">
+    <path d="M366 150v280M390 150v280M414 150v280M438 150v280"/>
+  </g>
+  <rect x="348" y="150" width="52" height="280" fill="#D4C2AF" fill-opacity="0.05"/>
+  <text x="400" y="466" font-family="monospace" font-size="9" fill="#D4C2AF" fill-opacity="0.5" text-anchor="middle" letter-spacing="1.2">WALLS &amp; CEILINGS</text>
+
+  <!-- ===== ZONE 4: FINISHED ===== -->
+  <rect x="508" y="96" width="112" height="334" fill="#D4C2AF" fill-opacity="0.055"/>
+  <rect x="508" y="96" width="112" height="220" fill="url(#warm)"/>
+  <g stroke="#D4C2AF" stroke-opacity="0.5" stroke-width="1.4">
+    <path d="M508 430V96M620 430V96"/>
+    <path d="M508 150h112"/>
+  </g>
+  <!-- ceiling lights -->
+  <g stroke="#C78157" stroke-width="1.4">
+    <path d="M528 150v10h24v-10M584 150v10h24v-10"/>
+  </g>
+  <g fill="#C78157" fill-opacity="0.5">
+    <rect x="528" y="158" width="24" height="3"/><rect x="584" y="158" width="24" height="3"/>
+  </g>
+  <!-- light pools on the floor -->
+  <path d="M524 430l16-56h20l16 56z" fill="#C78157" fill-opacity="0.07"/>
+  <path d="M580 430l16-56h20l16 56z" fill="#C78157" fill-opacity="0.07"/>
+  <!-- furniture suggestion: a desk and partition -->
+  <g stroke="#D4C2AF" stroke-opacity="0.45">
+    <path d="M524 386h56v6h-56z" fill="#D4C2AF" fill-opacity="0.12"/>
+    <path d="M532 392v22M572 392v22"/>
+    <path d="M596 350v40" stroke-opacity="0.3"/>
+  </g>
+  <!-- glazing -->
+  <g stroke="#D4C2AF" stroke-opacity="0.28">
+    <path d="M508 200h112M508 280h112"/>
+  </g>
+  <text x="564" y="466" font-family="monospace" font-size="9" fill="#C78157" fill-opacity="0.85" text-anchor="middle" letter-spacing="1.2">FINISHED</text>
+
+  <!-- Progress rule across the top -->
+  <g stroke="#D4C2AF" stroke-opacity="0.25">
+    <path d="M40 46H620"/>
+    <path d="M40 40v12M200 40v12M360 40v12M520 40v12M620 40v12"/>
+  </g>
+  <path d="M40 46H620" stroke="url(#cop3)" stroke-width="1.8" stroke-opacity="0.55"/>
+  <g fill="#C78157"><path d="M614 40l10 6-10 6z"/></g>
+</svg>

@@ -830,6 +830,12 @@ img { display: block; max-width: 100%; }
   transform: rotate(45deg);
 }
 
+/* No published, completed project yet: the Projects section and the
+   line above it stay off the page (script.js puts .no-projects on
+   <html>). The menu leaves out its link at the same time. */
+.no-projects #projektet,
+.no-projects .sectionline--projects { display: none; }
+
 /* ===================================================================
    SECTION SHELL + HEADINGS
    =================================================================== */
@@ -1742,8 +1748,10 @@ img { display: block; max-width: 100%; }
 
 .form__textarea { min-height: 118px; resize: vertical; line-height: 1.6; }
 
+/* Form hints: muted but readable (5:1 on the field), same treatment
+   on every Zone Group form. */
 .form__input::placeholder,
-.form__textarea::placeholder { color: var(--text-faint); }
+.form__textarea::placeholder { color: #8B8680; opacity: 1; }
 
 .form__input:focus,
 .form__select:focus,

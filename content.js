@@ -326,12 +326,22 @@ const FEATURES = [
 
 /* ---------------------------------------------------------------------
    8. PROJEKTET
-   ⚠ TË GJITHA HYRJET MË POSHTË JANË SHEMBUJ — ZËVENDËSOJINI.
-   Vendosni `placeholder: false` kur hyrja bëhet projekt real.
+   Faqja shfaq VETËM projektet e publikuara dhe të përfunduara:
+     placeholder: false   hyrja është projekt real, jo shembull
+     published:   true    projekti publikohet në faqe
+     completed:   true    projekti është realizuar (i përfunduar)
+   Gjashtë hyrjet `placeholder: true` më poshtë janë shembuj strukturorë
+   dhe nuk shfaqen kurrë në faqe. Kopjoni njërën, plotësoni të dhënat
+   reale dhe vendosni tri vlerat si më sipër.
+
+   Derisa të mos ketë asnjë projekt të publikuar dhe të përfunduar, i
+   gjithë seksioni "Projektet" dhe çdo lidhje drejt #projektet (menyja
+   në desktop dhe në celular) fshihen vetë. Projekti i parë i tillë i
+   kthen ato, pa ndryshim tjetër.
+
+   Only published, completed projects are shown. While there are none,
+   the Projects section and every link to #projektet stay hidden.
    --------------------------------------------------------------------- */
-const PROJECTS_NOTE =
-  "Hyrjet më poshtë janë shembuj strukturorë dhe nuk paraqesin projekte të " +
-  "realizuara. Zëvendësojini me projektet tuaja në skedarin content.js.";
 
 const PROJECT_FILTERS = [
   { label: "Të gjitha", value: "all" },
@@ -346,6 +356,8 @@ const PROJECT_FILTERS = [
 const PROJECTS = [
   {
     placeholder: true,
+    published: false,
+    completed: false,
     name: "Emri i projektit",
     category: "Komercial",
     type: "Objekt zyrash",
@@ -357,6 +369,8 @@ const PROJECTS = [
   },
   {
     placeholder: true,
+    published: false,
+    completed: false,
     name: "Emri i projektit",
     category: "Banim",
     type: "Kompleks banimi",
@@ -368,6 +382,8 @@ const PROJECTS = [
   },
   {
     placeholder: true,
+    published: false,
+    completed: false,
     name: "Emri i projektit",
     category: "Hotelieri",
     type: "Hotel",
@@ -379,6 +395,8 @@ const PROJECTS = [
   },
   {
     placeholder: true,
+    published: false,
+    completed: false,
     name: "Emri i projektit",
     category: "Industri",
     type: "Objekt industrial",
@@ -390,6 +408,8 @@ const PROJECTS = [
   },
   {
     placeholder: true,
+    published: false,
+    completed: false,
     name: "Emri i projektit",
     category: "Renovim",
     type: "Rikonstruksion",
@@ -401,6 +421,8 @@ const PROJECTS = [
   },
   {
     placeholder: true,
+    published: false,
+    completed: false,
     name: "Emri i projektit",
     category: "Fit-out",
     type: "Hapësirë komerciale",
@@ -496,9 +518,9 @@ const QUOTE = {
     orCall: "ose telefononi direkt"
   },
   placeholders: {
-    name: "EMRI MBIEMRI",
-    phone: "p.sh. +383 4x xxx xxx",
-    email: "p.sh. emri@shembull.com",
+    name: "Emri dhe mbiemri",
+    phone: "+383 4X XXX XXX",
+    email: "emri@kompania.com",
     message: "Lloji i punimeve, sipërfaqja e përafërt, afati i dëshiruar, gjendja aktuale e objektit…"
   },
   validation: {
@@ -538,7 +560,6 @@ const TEXT = {
   viewService:   "Shiko detajet për",
   close:         "Mbyll",
   scope:         "Fushëveprimi",
-  placeholderTag: "Shembull",
   projectServices: "Shërbimet e realizuara",
   projectType:   "Lloji i objektit",
   projectYear:   "Viti",
@@ -554,6 +575,6 @@ const TEXT = {
 window.ZONE_ENG = {
   DISPLAY_PHONE, CALL_PHONE, EMAIL, CITY, SITE_URL, LAST_UPDATED,
   NAV, HERO, SERVICES, TIMELINE, SYSTEMS, FEATURES,
-  PROJECTS, PROJECT_FILTERS, PROJECTS_NOTE,
+  PROJECTS, PROJECT_FILTERS,
   WHY, PROCESS, SECTORS, QUOTE, FOOTER, TEXT
 };

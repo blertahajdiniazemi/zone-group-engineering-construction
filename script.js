@@ -15,6 +15,18 @@
 
   var C = window.ZONE_ENG || {};
   var T = C.TEXT || {};
+
+  /* Only published, completed projects reach the page; the sample
+     entries (placeholder: true) never do. With none, the Projects
+     section, its divider and every menu link to #projektet stay off
+     the page (.no-projects on <html>, set here before the page is
+     drawn). The first published, completed project brings them back. */
+  var PROJECTS = [];
+  for (var pi = 0; pi < (C.PROJECTS || []).length; pi++) {
+    var pr = C.PROJECTS[pi];
+    if (pr && pr.placeholder !== true && pr.published === true && pr.completed === true) PROJECTS.push(pr);
+  }
+  if (!PROJECTS.length) document.documentElement.className += " no-projects";
   var activeFilter = "all";
   var lastFocused = null;
 
@@ -145,6 +157,7 @@
     var markup = "";
 
     for (var i = 0; i < C.NAV.length; i++) {
+      if (!PROJECTS.length && C.NAV[i].href === "#projektet") continue;
       markup += '<a class="nav__link" href="' + esc(C.NAV[i].href) + '">' +
         esc(C.NAV[i].label) + "</a>";
     }
@@ -406,12 +419,12 @@
     grid.innerHTML = "";
 
     var visible = [];
-    for (var i = 0; i < C.PROJECTS.length; i++) {
-      if (activeFilter === "all" || C.PROJECTS[i].category === activeFilter) visible.push(i);
+    for (var i = 0; i < PROJECTS.length; i++) {
+      if (activeFilter === "all" || PROJECTS[i].category === activeFilter) visible.push(i);
     }
 
     if (count) {
-      count.textContent = visible.length + " " + (visible.length === 1 ? "projekt" : "projekte");
+      count.textContent = visible.length + " " + zgT(visible.length === 1 ? "projekt" : "projekte");
     }
 
     if (!visible.length) {
@@ -437,9 +450,6 @@
           '<figure class="pcard__figure">' +
             '<img class="pcard__photo" alt="' + esc(item.name) + '" loading="lazy">' +
             '<span class="pcard__tag">' + esc(item.category) + "</span>" +
-            (item.placeholder
-              ? '<span class="pcard__flag">' + esc(T.placeholderTag || "Shembull") + "</span>"
-              : "") +
           "</figure>" +
           '<div class="pcard__body">' +
             '<h3 class="pcard__name">' + esc(item.name) + "</h3>" +
@@ -465,7 +475,7 @@
         if (animate) {
           setTimeout(function () { card.classList.add("is-drawn"); }, 40 + position * 60);
         }
-      })(C.PROJECTS[visible[v]], visible[v], v);
+      })(PROJECTS[visible[v]], visible[v], v);
     }
 
     if (!animate && window.ZoneDrafting) window.ZoneDrafting.observe();
@@ -537,7 +547,6 @@
     setText("qEyebrow", Q.eyebrow);
     setText("qTitle", Q.title);
     setText("qText", Q.text);
-    setText("projectsNote", C.PROJECTS_NOTE);
 
     var form = el("quoteForm");
     if (!form) return;
@@ -555,7 +564,7 @@
 
     form.innerHTML =
       '<div class="form__grid">' +
-        '<div><label class="form__label" for="qName">' + esc(Q.labels.name) + "</label>" +
+        '<div><label class="form__label" for="qName">' + esc(Q.labels.name) + " <span>*</span></label>" +
           '<input class="form__input" id="qName" name="name" type="text" autocomplete="name" placeholder="' +
             esc(Q.placeholders.name) + '"><span class="form__error" data-error="name"></span></div>' +
         '<div><label class="form__label" for="qPhone">' + esc(Q.labels.phone) + "</label>" +
@@ -736,7 +745,7 @@
   }
 
   function openProject(index) {
-    var p = C.PROJECTS[index];
+    var p = PROJECTS[index];
     if (!p) return;
 
     var services = "";
@@ -745,9 +754,6 @@
     showDetail(
       '<img class="detail__photo" alt="' + esc(p.name) + '">' +
       '<div class="detail__body">' +
-        (p.placeholder
-          ? '<p class="detail__flag">' + esc(C.PROJECTS_NOTE) + "</p>"
-          : "") +
         '<p class="detail__eyebrow">' + esc(p.category) + "</p>" +
         '<h2 class="detail__title" id="detailTitle">' + esc(p.name) + "</h2>" +
         '<div class="detail__specs">' +

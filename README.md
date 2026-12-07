@@ -133,27 +133,33 @@ Add or remove services freely — the grid reflows and the numbering
 
 ## Step 3 — Your projects ⚠
 
-**The six projects in there now are structural samples, not real work.**
-They are deliberately marked so they can't be shipped by accident:
+**The page shows only published, completed projects.** The six entries
+in `content.js` now are structural samples, not real work, and they
+never appear on the page. While there is no published, completed
+project, the whole Projects section, the line above it and the
+**Projektet** link in the desktop and mobile menus are left off the
+page. The first published, completed project brings them all back,
+under the heading **Projekte të realizuara** ("Completed projects" in
+English). Nothing else needs to be switched.
 
-- a copper **Shembull** badge on every card
-- **SHEMBULL — ZËVENDËSO** printed into the artwork itself
-- a warning above the grid, and another inside each project's panel
-
-All of that is driven by one field:
+A project is shown when all three fields say so:
 
 ```js
 {
-  placeholder: true,   // ← set to false once it's a real project
+  placeholder: false,  // a real project, not a sample
+  published: true,     // show it on the page
+  completed: true,     // the work is finished
   name: "Emri i projektit",
   category: "Komercial",
   …
 }
 ```
 
-Set `placeholder: false` and the badge and warnings disappear for that
-project. **Do not set it to false while the content is still sample
-text** — that is the only thing stopping a made-up project going live.
+Copy one of the sample blocks, fill in the real details, then set the
+three fields as above. **Leave `placeholder: true` on anything that is
+still sample text**: that is what keeps a made-up project off the page.
+The samples' artwork still has **SHEMBULL — ZËVENDËSO** printed into it,
+so replace the image too.
 
 `category` must match one of the filter values in `PROJECT_FILTERS`
 exactly, including capitals and the ë, or the filter won't find it.

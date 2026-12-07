@@ -28,7 +28,7 @@ window.ZGI18N && ZGI18N.add({
     "Tetë disiplina, të lidhura mes vete.": "Eight disciplines, connected to each other.",
     "Secila fushë funksionon më mirë kur planifikohet së bashku me të tjerat. Klikoni një shërbim për fushëveprimin e plotë.": "Each discipline works best when it is planned together with the others. Click a service to see its full scope.",
     "Projektet": "Projects",
-    "Struktura e një projekti të dokumentuar.": "The structure of a documented project.",
+    "Projekte të realizuara": "Completed projects",
     "Filtro projektet": "Filter projects",
     "Kontakt": "Contact",
     "Mbyll": "Close",
@@ -48,7 +48,6 @@ window.ZGI18N && ZGI18N.add({
     "Sistemet mekanike dimensionohen sipas hapësirës dhe përdorimit të saj. Kanalet, dhomat teknike dhe pajisjet pozicionohen që të jenë të qasshme, të heshtura dhe të balancuara para se objekti të dorëzohet.": "Mechanical systems are sized according to the space and how it is used. Ducts, plant rooms and equipment are positioned so that they are accessible, quiet and balanced before the building is handed over.",
     "E njëjta ekip ndjek objektin nga faza bruto deri te dorëzimi. Kjo do të thotë se instalimet dihen para se muret të mbyllen, dhe finiturat nuk hapen sërish për korrigjime.": "The same team follows the building from the shell phase through to handover. This means installations are known before the walls are closed, and finishes are not reopened for corrections.",
     "Elementet metalike përgatiten sipas matjeve të objektit dhe montohen si pjesë e tërësisë — jo si shtesë e improvizuar në fund të punës.": "Steel elements are fabricated to the building's measurements and installed as part of the whole — not as an improvised addition at the end of the job.",
-    "Hyrjet më poshtë janë shembuj strukturorë dhe nuk paraqesin projekte të realizuara. Zëvendësojini me projektet tuaja në skedarin content.js.": "The entries below are structural examples and do not represent completed projects. Replace them with your own projects in the content.js file.",
     "Kur inxhinieria, instalimet dhe ndërtimi ndjeken nga i njëjti ekip, përgjegjësia nuk kalon nga njëri te tjetri kur diçka nuk përputhet.": "When engineering, installations and construction are handled by the same team, responsibility does not pass from one party to another when something does not fit.",
     "Zgjidhni shërbimet që ju interesojnë dhe shtoni pak detaje. Ju kthejmë përgjigje me hapat e mëtejshëm. Nëse ju del më shpejt, telefononi direkt.": "Select the services you are interested in and add a few details. We will reply with the next steps. If it is quicker for you, call directly.",
     "Do të hapet email-i juaj me të dhënat e plotësuara. Nëse nuk hapet, telefononi ose na shkruani në adresën më poshtë.": "Your email app will open with the details filled in. If it does not open, call us or write to us at the address below.",
@@ -278,9 +277,6 @@ window.ZGI18N && ZGI18N.add({
     "Shërbimet që ju interesojnë": "Services you are interested in",
     "Përshkrimi i shkurtër": "Short description",
     "ose telefononi direkt": "or call directly",
-    "EMRI MBIEMRI": "FULL NAME",
-    "p.sh. +383 4x xxx xxx": "e.g. +383 4x xxx xxx",
-    "p.sh. emri@shembull.com": "e.g. name@example.com",
     "Lloji i punimeve, sipërfaqja e përafërt, afati i dëshiruar, gjendja aktuale e objektit…": "Type of work, approximate area, desired timeline, current condition of the building…",
     "Ju lutemi shkruani emrin tuaj.": "Please enter your name.",
     "Ju lutemi shkruani një numër telefoni ku mund t'ju kontaktojmë.": "Please enter a phone number where we can reach you.",
@@ -293,7 +289,6 @@ window.ZGI18N && ZGI18N.add({
     "Të gjitha të drejtat e rezervuara.": "All rights reserved.",
     "Telefono direkt": "Call directly",
     "Shiko detajet për": "View details for",
-    "Shembull": "Example",
     "Shërbimet e realizuara": "Services delivered",
     "SHTO FOTOGRAFI": "ADD PHOTO",
     "Asnjë projekt në këtë kategori për momentin.": "No projects in this category at the moment.",
@@ -306,10 +301,21 @@ window.ZGI18N && ZGI18N.add({
     "Shërbimet:": "Services:",
     "Përshkrimi:": "Description:",
     "Kërkesë për ofertë —": "Quote request —",
+    "projekt": "project",
+    "projekte": "projects",
     /* ---- composed at runtime / other ---- */
     "Objekt zyrash": "Office building",
     "Rikonstruksion": "Reconstruction",
     "Hapësirë komerciale": "Commercial space"
+  },
+  /* Form hints. A hint can share its label's Albanian words yet need
+     other English (label "Full name", hint "First and last name"),
+     so the hints are listed here for the placeholder only. */
+  attributes: {
+    placeholder: {
+      "Emri dhe mbiemri": "First and last name",
+      "emri@kompania.com": "name@company.com"
+    }
   },
   /* Illustrations that contain Albanian words */
   assets: {

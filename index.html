@@ -174,15 +174,17 @@
 <!-- ===================== SEKSIONET ME FOKUS ===================== -->
 <div id="features"></div>
 
-<span class="sectionline" aria-hidden="true"></span>
+<span class="sectionline sectionline--projects" aria-hidden="true"></span>
 
 <!-- ===================== PROJEKTET ===================== -->
+<!-- Shown only when content.js has a published, completed project;
+     until then this section, the line above it and the menu link are
+     left off the page (script.js). -->
 <section class="section" id="projektet">
   <div class="shell">
     <header class="sechead">
       <p class="sechead__eyebrow reveal">Projektet</p>
-      <h2 class="sechead__title reveal" data-delay="1">Struktura e një projekti të dokumentuar.</h2>
-      <p class="sechead__note reveal" data-delay="2" id="projectsNote"></p>
+      <h2 class="sechead__title reveal" data-delay="1">Projekte të realizuara</h2>
     </header>
     <div class="filterbar reveal" data-delay="2">
       <div class="filterbar__buttons" id="projectFilters" role="group" aria-label="Filtro projektet"></div>
@@ -298,7 +300,9 @@
 </div>
 
 <script src="content.js"></script>
-<script>window.ZGI18N && ZGI18N.localizeData(window.ZONE_ENG, { allow: ["type"] });</script>
+<!-- Form hints ("placeholders") are left in Albanian here and translated
+     on the page, where the placeholder dictionary applies. -->
+<script>window.ZGI18N && ZGI18N.localizeData(window.ZONE_ENG, { allow: ["type"], skip: ["placeholders"] });</script>
 <script src="script.js"></script>
 <script src="drafting.js"></script>
 <script src="zg/zg-nav.js" data-company="engineering"></script>
